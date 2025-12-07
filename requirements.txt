@@ -1,0 +1,31 @@
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+pydantic==2.5.3
+python-multipart==0.0.6
+PyPDF2==3.0.1
+sentence-transformers==2.2.2
+huggingface-hub==0.19.4
+transformers==4.36.2
+anthropic==0.18.1
+numpy==1.26.3
+httpx==0.26.0
+aiosqlite==0.19.0
+torch==2.1.2+cpu
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+
+
+
+# fastapi==0.109.0
+# uvicorn[standard]==0.27.0
+# pydantic==2.5.3
+# python-multipart==0.0.6
+# PyPDF2==3.0.1
+# sentence-transformers==2.2.2
+# huggingface-hub==0.19.4
+# transformers==4.36.2
+# anthropic==0.18.1
+# numpy==1.26.3
+# httpx==0.26.0
+# aiosqlite==0.19.0
+# torch==2.1.2
